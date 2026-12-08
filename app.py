@@ -50,4 +50,4 @@ elif page=='Live CNN Demo':
     st.metric('Predicted shape',max(p,key=p.get)); st.bar_chart(pd.Series(p,name='Model score'))
     m=json.loads((ROOT/'shape_metrics.json').read_text()); st.write(f"Synthetic test accuracy: {m['test_accuracy']:.1%} on {m['test_images']} generated images. This simple benchmark does not measure medical performance.")
 else:
-    st.write('Dataset provenance and publication permissions remain unverified. Patient-level splitting and external clinical validation were not established. Class imbalance and possible augmented-image leakage limit interpretation. The research model is not deployed. No real image upload is offered.')
+    st.write('The research dataset matches the Alzheimer MRI Preprocessed Dataset published by Kumar and Shastri (2025) on Mendeley Data, listed under CC BY 4.0. The original collection history and underlying third-party rights remain unverified. Patient-level splitting and external clinical validation were not established. Class imbalance and possible augmented-image leakage limit interpretation. The research model is not deployed. No real image upload is offered.')
