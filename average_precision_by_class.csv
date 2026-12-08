@@ -1,0 +1,5 @@
+Class,Average_Precision,Class_Prevalence
+Non Demented,0.8337590732629546,0.5
+Very Mild Demented,0.5757903294218812,0.35
+Mild Demented,0.4544114090040351,0.140625
+Moderate Demented,0.8779541446208113,0.009375

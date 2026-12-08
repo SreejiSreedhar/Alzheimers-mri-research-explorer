@@ -1,0 +1,8 @@
+Class,Predicted_Class,Errors
+Non_Demented,Very Mild Demented,146
+Very_Mild_Demented,Non Demented,77
+Mild_Demented,Very Mild Demented,71
+Very_Mild_Demented,Mild Demented,43
+Non_Demented,Mild Demented,25
+Mild_Demented,Non Demented,9
+Moderate_Demented,Mild Demented,4

@@ -1,0 +1,5 @@
+Class,Training,Validation,Testing
+Non_Demented,2240,480,480
+Very_Mild_Demented,1568,336,336
+Mild_Demented,627,134,135
+Moderate_Demented,45,10,9

@@ -1,0 +1,10 @@
+*.zip
+*.keras
+*.h5
+Dataset/
+private_models/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.pytest_cache/
+.venv/

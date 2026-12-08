@@ -1,0 +1,7 @@
+{
+  "train_images": 900,
+  "test_images": 300,
+  "test_accuracy": 1.0,
+  "seed": 42,
+  "epochs": 12
+}

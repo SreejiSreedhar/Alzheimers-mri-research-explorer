@@ -1,0 +1,5 @@
+Class,Training_Images,Class_Weight
+Non_Demented,2240,0.5
+Very_Mild_Demented,1568,0.7142857142857143
+Mild_Demented,627,1.7862838915470494
+Moderate_Demented,45,24.88888888888889

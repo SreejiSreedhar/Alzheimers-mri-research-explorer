@@ -1,0 +1,35 @@
+{
+    "project": "Alzheimer's MRI Classification",
+    "original_images": 6400,
+    "clean_images": 6400,
+    "classes": [
+        "Non_Demented",
+        "Very_Mild_Demented",
+        "Mild_Demented",
+        "Moderate_Demented"
+    ],
+    "image_size": [
+        128,
+        128
+    ],
+    "training_images": 4480,
+    "validation_images": 960,
+    "testing_images": 960,
+    "selected_model": "MobileNetV2 Fine-Tuned",
+    "validation_macro_f1": 0.5436835383286789,
+    "test_metrics": {
+        "Accuracy": 0.609375,
+        "Balanced_Accuracy": 0.5623925264550265,
+        "Macro_Precision": 0.6785486531858262,
+        "Macro_Recall": 0.5623925264550265,
+        "Macro_F1": 0.6005468218437178,
+        "Weighted_F1": 0.6154993019443455,
+        "Macro_ROC_AUC": 0.8429639932139747
+    },
+    "patient_level_split_verified": false,
+    "external_validation": false,
+    "clinical_use": false,
+    "dataset_licence_verified": false,
+    "tensorflow_version": "2.21.0",
+    "random_seed": 42
+}
