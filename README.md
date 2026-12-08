@@ -2,6 +2,15 @@
 
 Educational computer vision project extending an original CNN implementation through transfer learning, MobileNetV2 fine-tuning, class imbalance handling and multiclass performance evaluation. This project is not a clinically validated diagnostic system.
 
+
+## Live Application
+
+[Launch Alzheimer's MRI Research Explorer](https://alzheimers-mri-research-explorer.streamlit.app/)
+
+The application presents experimental medical imaging research results alongside an independent PyTorch CNN demonstration trained on synthetic geometric shapes.
+
+The original MRI classification model is not deployed. This application is intended exclusively for educational purposes and is not a clinical diagnostic tool.
+
 ## Workflow
 - 6,400 labelled images; exact pixel duplicate checks; stratified image-level split (4,480 / 960 / 960).
 - Custom CNN, frozen MobileNetV2 and fine-tuned MobileNetV2; training-only class weights and augmentation.
