@@ -26,22 +26,33 @@ The original MRI classification model is not deployed. This application is inten
 
 Selected model test accuracy 60.94%, balanced accuracy 56.24%, macro F1 0.6005, macro one-vs-rest ROC-AUC 0.8430. Majority baseline test accuracy 50%, macro F1 0.1667. Moderate Demented recall 5/9; Mild Demented recall 55/135.
 
-### Dataset Source and Licence
+## Dataset and Licensing
 
-- **Dataset:** Alzheimer's MRI Brain Scan Images (Augmented)
-- **Platform:** Kaggle
-- **Uploader:** vencerlanz09
-- **Source:** https://www.kaggle.com/datasets/vencerlanz09/alzheimers-mri-brain-scan-images-augmented
-- **Referenced listing licence (not independently verified for the supplied dataset):** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **Dataset:** Alzheimer MRI Preprocessed Dataset
+- **Authors:** Sachin Kumar and Sourabh Shastri
+- **Repository:** Mendeley Data, Version 1 (2025)
+- **Dataset source:** https://doi.org/10.17632/3r8hw8wmmk.1
+- **Listed licence:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 - **Licence URL:** https://creativecommons.org/licenses/by/4.0/
+- **Total images:** 6,400
+- **Image dimensions:** 128 × 128 pixels
+- **Number of classes:** 4
 
-The exact match between the supplied dataset and the referenced listing has not been independently established; publication permissions remain unresolved.
+### Dataset Verification
 
-The dataset was processed for educational machine learning experiments, including image preprocessing, duplicate detection, data splitting and training-time augmentation.
+The original dataset used in this project was compared against the Mendeley Data archive using SHA-256 file hashes and decoded pixel hashes. All 6,400 corresponding images matched exactly.
 
-The original MRI images and trained model weights are not redistributed in this repository.
+The research applies image preprocessing, data splitting, training-time augmentation, deep learning classification and statistical evaluation.
 
-The original clinical data provenance, patient-level identifiers and data collection methodology have not been independently verified. This project is intended for educational and portfolio purposes, not clinical diagnosis.
+The original download history, upstream collection provenance and underlying third-party rights have not been independently established.
+
+Raw MRI images and trained medical classification model weights are not redistributed in this repository. The deployed CNN inference demonstration uses independently generated, nonmedical geometric images.
+
+### Dataset Citation
+
+Kumar, Sachin; Shastri, Sourabh (2025). *Alzheimer MRI Preprocessed Dataset*. Mendeley Data, V1. DOI: 10.17632/3r8hw8wmmk.1.
+
+
 
 ## Limitations and Responsible Use
 
